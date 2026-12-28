@@ -1,0 +1,147 @@
+{
+  "version": "4.5.10 LTS",
+  "sha256": "eeb4950cf8b84a82e4b20084492912d02f6e33f663332e59fe1f35318fd970b0",
+  "inventory": {
+    "objects": 401,
+    "materials": 14,
+    "bones": 20,
+    "modifiers": 518,
+    "constraints": 3,
+    "drivers": 6,
+    "mesh_parts": 343,
+    "frame_attachments": 20,
+    "cameras": 4,
+    "actions": 0,
+    "geometry_nodes": 0,
+    "external_paths": 0,
+    "libraries": 0,
+    "external_images": 0,
+    "external_fonts": 0,
+    "caches": 0,
+    "scripts": 0,
+    "lights": 4
+  },
+  "beacon_tests": [
+    {
+      "angle": 0,
+      "positions_m": [
+        [
+          -0.281,
+          0.28,
+          2.06
+        ],
+        [
+          0.281,
+          0.28,
+          2.06
+        ]
+      ],
+      "worst_error_mm": 0.0,
+      "fixed_max_drift": 0.0
+    },
+    {
+      "angle": 15,
+      "positions_m": [
+        [
+          -0.352693,
+          0.28,
+          2.050561
+        ],
+        [
+          0.352693,
+          0.28,
+          2.050561
+        ]
+      ],
+      "worst_error_mm": 0.0,
+      "fixed_max_drift": 0.0
+    },
+    {
+      "angle": 30,
+      "positions_m": [
+        [
+          -0.4195,
+          0.28,
+          2.022889
+        ],
+        [
+          0.4195,
+          0.28,
+          2.022889
+        ]
+      ],
+      "worst_error_mm": 0.0,
+      "fixed_max_drift": 0.0
+    },
+    {
+      "angle": 45,
+      "positions_m": [
+        [
+          -0.476869,
+          0.28,
+          1.978869
+        ],
+        [
+          0.476869,
+          0.28,
+          1.978869
+        ]
+      ],
+      "worst_error_mm": 0.0,
+      "fixed_max_drift": 0.0
+    },
+    {
+      "angle": 60,
+      "positions_m": [
+        [
+          -0.520889,
+          0.28,
+          1.9215
+        ],
+        [
+          0.520889,
+          0.28,
+          1.9215
+        ]
+      ],
+      "worst_error_mm": 0.0,
+      "fixed_max_drift": 0.0
+    },
+    {
+      "angle": 72,
+      "positions_m": [
+        [
+          -0.544443,
+          0.28,
+          1.868598
+        ],
+        [
+          0.544443,
+          0.28,
+          1.868598
+        ]
+      ],
+      "worst_error_mm": 0.0,
+      "fixed_max_drift": 0.0
+    },
+    {
+      "angle": 0,
+      "positions_m": [
+        [
+          -0.281,
+          0.28,
+          2.06
+        ],
+        [
+          0.281,
+          0.28,
+          2.06
+        ]
+      ],
+      "worst_error_mm": 0.0,
+      "fixed_max_drift": 0.0
+    }
+  ],
+  "unchanged_checks": 18,
+  "restored": true
+}

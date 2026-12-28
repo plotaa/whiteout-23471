@@ -1,0 +1,226 @@
+{
+  "blender": "4.5.10 LTS",
+  "sha256": "eeb4950cf8b84a82e4b20084492912d02f6e33f663332e59fe1f35318fd970b0",
+  "objects": 401,
+  "materials": 14,
+  "modifiers": 518,
+  "bones": 20,
+  "driver_count": 6,
+  "bounds": {
+    "A": [
+      0.325765,
+      0.05126,
+      0.660409,
+      0.903348
+    ],
+    "B": [
+      0.351501,
+      0.07295,
+      0.668478,
+      0.879102
+    ],
+    "D": [
+      0.328151,
+      0.090151,
+      0.645606,
+      0.872905
+    ]
+  },
+  "external_paths": [],
+  "restored": true,
+  "states": {
+    "rest": {
+      "settings": {
+        "Shield_mm": 4.0,
+        "Antenna_mm": 85.0,
+        "Pod_deg": 15.0,
+        "Cuff_mm": 7.0
+      },
+      "pose": [],
+      "actual_left_flex_deg": 0.0,
+      "left_elbow": [
+        0.477,
+        -0.018,
+        1.295
+      ],
+      "left_glove": [
+        0.496,
+        -0.194,
+        1.006
+      ],
+      "mast_z": 2.049,
+      "hood_z": 1.797,
+      "port": [
+        -0.352693,
+        0.28,
+        2.050561
+      ],
+      "starboard": [
+        0.352693,
+        0.28,
+        2.050561
+      ]
+    },
+    "deploy": {
+      "settings": {
+        "Shield_mm": 74.0,
+        "Antenna_mm": 200.0,
+        "Pod_deg": 60.0,
+        "Cuff_mm": 25.0
+      },
+      "pose": [],
+      "actual_left_flex_deg": 0.0,
+      "left_elbow": [
+        0.477,
+        -0.018,
+        1.295
+      ],
+      "left_glove": [
+        0.496,
+        -0.194,
+        1.006
+      ],
+      "mast_z": 2.164,
+      "hood_z": 1.867,
+      "port": [
+        -0.520889,
+        0.28,
+        1.9215
+      ],
+      "starboard": [
+        0.520889,
+        0.28,
+        1.9215
+      ]
+    },
+    "poseD": {
+      "settings": {
+        "Shield_mm": 62.0,
+        "Antenna_mm": 168.0,
+        "Pod_deg": 58.0,
+        "Cuff_mm": 21.0
+      },
+      "pose": [
+        [
+          "Head",
+          2,
+          23
+        ],
+        [
+          "Forearm.L",
+          0,
+          -54
+        ],
+        [
+          "Upper.L",
+          0,
+          -16
+        ],
+        [
+          "Upper.R",
+          1,
+          10
+        ]
+      ],
+      "actual_left_flex_deg": -54.0,
+      "left_elbow": [
+        0.477,
+        -0.114603,
+        1.313636
+      ],
+      "left_glove": [
+        0.496,
+        -0.446369,
+        1.380178
+      ],
+      "mast_z": 2.132,
+      "hood_z": 1.855,
+      "port": [
+        -0.515909,
+        0.28,
+        1.929788
+      ],
+      "starboard": [
+        0.515909,
+        0.28,
+        1.929788
+      ]
+    },
+    "stow": {
+      "settings": {
+        "Shield_mm": 0.0,
+        "Antenna_mm": 0.0,
+        "Pod_deg": 0.0,
+        "Cuff_mm": 0.0
+      },
+      "pose": [
+        [
+          "Forearm.L",
+          0,
+          30
+        ]
+      ],
+      "actual_left_flex_deg": 12.0,
+      "left_elbow": [
+        0.477,
+        -0.018,
+        1.295
+      ],
+      "left_glove": [
+        0.496,
+        -0.130068,
+        0.975723
+      ],
+      "mast_z": 1.964,
+      "hood_z": 1.793,
+      "port": [
+        -0.281,
+        0.28,
+        2.06
+      ],
+      "starboard": [
+        0.281,
+        0.28,
+        2.06
+      ]
+    },
+    "extension": {
+      "settings": {
+        "Shield_mm": 103.0,
+        "Antenna_mm": 214.0,
+        "Pod_deg": 72.0,
+        "Cuff_mm": 28.0
+      },
+      "pose": [
+        [
+          "Forearm.L",
+          0,
+          -110
+        ]
+      ],
+      "actual_left_flex_deg": -89.0,
+      "left_elbow": [
+        0.477,
+        -0.018,
+        1.295
+      ],
+      "left_glove": [
+        0.496,
+        -0.310028,
+        1.465929
+      ],
+      "mast_z": 2.178,
+      "hood_z": 1.896,
+      "port": [
+        -0.544443,
+        0.28,
+        1.868598
+      ],
+      "starboard": [
+        0.544443,
+        0.28,
+        1.868598
+      ]
+    }
+  }
+}

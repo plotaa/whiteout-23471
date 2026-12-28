@@ -1,0 +1,65 @@
+Whiteout 17  /  GT 14458  /  Blender 4.5.10 LTS  /  Windows x64
+Actual console excerpts. Local paths and render progress omitted.
+Commands use relative script names. In the standalone test the same script was passed by absolute path.
+Run in a writable copy. Only the WrongDirection example should return exit status 2.
+Whiteout.blend  SHA-256  eeb4950cf8b84a82e4b20084492912d02f6e33f663332e59fe1f35318fd970b0
+
+blender -b --factory-startup --disable-autoexec --offline-mode Whiteout.blend --python-exit-code 2 -P check.py
+rest {'settings': {'Shield_mm': 4.0, 'Antenna_mm': 85.0, 'Pod_deg': 15.0, 'Cuff_mm': 7.0}, 'pose': [], 'actual_left_flex_deg': 0.0, 'left_elbow': [0.477, -0.018, 1.295], 'left_glove': [0.496, -0.194, 1.006], 'mast_z': 2.049, 'hood_z': 1.797, 'port': [-0.352693, 0.28, 2.050561], 'starboard': [0.352693, 0.28, 2.050561]}
+deploy {'settings': {'Shield_mm': 74.0, 'Antenna_mm': 200.0, 'Pod_deg': 60.0, 'Cuff_mm': 25.0}, 'pose': [], 'actual_left_flex_deg': 0.0, 'left_elbow': [0.477, -0.018, 1.295], 'left_glove': [0.496, -0.194, 1.006], 'mast_z': 2.164, 'hood_z': 1.867, 'port': [-0.520889, 0.28, 1.9215], 'starboard': [0.520889, 0.28, 1.9215]}
+poseD {'settings': {'Shield_mm': 62.0, 'Antenna_mm': 168.0, 'Pod_deg': 58.0, 'Cuff_mm': 21.0}, 'pose': [('Head', 2, 23), ('Forearm.L', 0, -54), ('Upper.L', 0, -16), ('Upper.R', 1, 10)], 'actual_left_flex_deg': -54.0, 'left_elbow': [0.477, -0.114603, 1.313636], 'left_glove': [0.496, -0.446369, 1.380178], 'mast_z': 2.132, 'hood_z': 1.855, 'port': [-0.515909, 0.28, 1.929788], 'starboard': [0.515909, 0.28, 1.929788]}
+stow {'settings': {'Shield_mm': 0.0, 'Antenna_mm': 0.0, 'Pod_deg': 0.0, 'Cuff_mm': 0.0}, 'pose': [('Forearm.L', 0, 30)], 'actual_left_flex_deg': 12.0, 'left_elbow': [0.477, -0.018, 1.295], 'left_glove': [0.496, -0.130068, 0.975723], 'mast_z': 1.964, 'hood_z': 1.793, 'port': [-0.281, 0.28, 2.06], 'starboard': [0.281, 0.28, 2.06]}
+extension {'settings': {'Shield_mm': 103.0, 'Antenna_mm': 214.0, 'Pod_deg': 72.0, 'Cuff_mm': 28.0}, 'pose': [('Forearm.L', 0, -110)], 'actual_left_flex_deg': -89.0, 'left_elbow': [0.477, -0.018, 1.295], 'left_glove': [0.496, -0.310028, 1.465929], 'mast_z': 2.178, 'hood_z': 1.896, 'port': [-0.544443, 0.28, 1.868598], 'starboard': [0.544443, 0.28, 1.868598]}
+Whiteout verified {'blender': '4.5.10 LTS', 'sha256': 'eeb4950cf8b84a82e4b20084492912d02f6e33f663332e59fe1f35318fd970b0', 'objects': 401, 'materials': 14, 'modifiers': 518, 'bones': 20, 'driver_count': 6, 'bounds': {'A': [0.325765, 0.05126, 0.660409, 0.903348], 'B': [0.351501, 0.07295, 0.668478, 0.879102], 'D': [0.328151, 0.090151, 0.645606, 0.872905]}, 'external_paths': [], 'restored': True}
+Blender 4.5.10 LTS (hash 6dc0b208d1b5 built 2026-05-19 01:33:42)
+Blender quit
+Exit 0
+
+blender -b --factory-startup --disable-autoexec --offline-mode Whiteout.blend --python-exit-code 2 -P audit.py -- inspect
+Info: No missing files
+WHITEOUT INVENTORY {"actions": 0, "bones": 20, "caches": 0, "cameras": 4, "constraints": 3, "drivers": 6, "external_fonts": 0, "external_images": 0, "external_paths": 0, "frame_attachments": 20, "geometry_nodes": 0, "libraries": 0, "lights": 4, "materials": 14, "mesh_parts": 343, "modifiers": 518, "objects": 401, "scripts": 0}
+WHITEOUT SWEEP PASS 7 cases, 18 fixed transforms, max position error (mm) 0.0
+Blender 4.5.10 LTS (hash 6dc0b208d1b5 built 2026-05-19 01:33:42)
+Blender quit
+Exit 0
+
+blender -b --factory-startup --disable-autoexec --offline-mode Whiteout.blend --python-exit-code 2 -P audit.py -- edit
+WHITEOUT EDIT SAVED
+Blender 4.5.10 LTS (hash 6dc0b208d1b5 built 2026-05-19 01:33:42)
+Blender quit
+Exit 0
+
+blender -b --factory-startup --disable-autoexec --offline-mode Deploy.blend --python-exit-code 2 -P audit.py -- reopen --gpu
+Blender 4.5.10 LTS (hash 6dc0b208d1b5 built 2026-05-19 01:33:42)
+WHITEOUT REOPEN PASS 60.0 200.0 74.0 25.0
+WHITEOUT RENDER Deploy 1920 1280 48
+Blender quit
+Exit 0
+
+blender -b --factory-startup --disable-autoexec --offline-mode Whiteout.blend --python-exit-code 2 -P audit.py -- views --gpu
+Blender 4.5.10 LTS (hash 6dc0b208d1b5 built 2026-05-19 01:33:42)
+WHITEOUT RENDER A 1920 1280 48
+WHITEOUT RENDER B 1920 1280 48
+WHITEOUT RENDER C 1920 1280 48
+WHITEOUT RENDER D 1920 1280 48
+Blender quit
+Exit 0
+
+blender -b --factory-startup --disable-autoexec --offline-mode Whiteout.blend --python-exit-code 2 -P audit.py -- negative
+WHITEOUT NEGATIVE COPY SAVED
+Blender 4.5.10 LTS (hash 6dc0b208d1b5 built 2026-05-19 01:33:42)
+Blender quit
+Exit 0
+
+blender -b --factory-startup --disable-autoexec --offline-mode WrongDirection.blend --python-exit-code 2 -P check.py
+Blender 4.5.10 LTS (hash 6dc0b208d1b5 built 2026-05-19 01:33:42)
+AssertionError: (Vector((-0.20930710434913635, 0.08100000023841858, 0.510561466217041)), (-0.3526928754933983, 0.081, 0.510561453882072))
+Blender quit
+Exit 2
+
+Windows x64 / Cycles / 1920x1280 / RGB16 / 48 samples
+View   Max absolute channel difference (16-bit)   Mean absolute RGB difference (0-255 equivalent)
+A        1                                         0.0000506911
+B        1                                         0.0000543221
+C        1                                         0.0000537041
+D        1                                         0.0000500472
